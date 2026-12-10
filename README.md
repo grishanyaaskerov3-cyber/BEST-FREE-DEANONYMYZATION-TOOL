@@ -30,4 +30,7 @@ ONLY 2$ FOR 15 REQUESTS
 
 ВСЕГО 2$ ЗА 15 ЗАПРОСОВ
 
-<img width="491" height="658" alt="image" src="https://github.com/user-attachments/assets/c92d668e-4253-4bdd-b043-98055405b791" />
+<img width="491" height="658" alt="image" src="https://github.com/user-attachments/assets/9b276234-22f3-4491-9d88-4f031f68b9c6" />
+
+
+
